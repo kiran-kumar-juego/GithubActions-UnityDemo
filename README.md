@@ -8,4 +8,4 @@ The first is `activation.yml`.
 All actions use a Unity installation, which needs to be activated. `activation.yml` comes straight from game.ci's docs, you're free to modify it as you deem fit.
 
 `main.yml` is where you can setup your own build workflow.
-In my case, I'm caching my assets, uploading my build to artifacts, and (for now) creating a Windows64 build because that's all I care about.
+In my case, I'm caching my assets, uploading my build to artifacts, and (for now) creating a Windows64 build because that's all I care about.       
